@@ -1,5 +1,9 @@
 # Table Of Contents
-
+* [Information](https://github.com/eellak/gsoc2021-hashesDB/wiki/Work-Product-Report---GSoC-2021-Final-Report#information)
+* [Description](https://github.com/eellak/gsoc2021-hashesDB/wiki/Work-Product-Report---GSoC-2021-Final-Report#description)
+* [Challenges](https://github.com/eellak/gsoc2021-hashesDB/wiki/Work-Product-Report---GSoC-2021-Final-Report#challenges)
+* [Learning Outcomes](https://github.com/eellak/gsoc2021-hashesDB/wiki/Work-Product-Report---GSoC-2021-Final-Report#description)
+* [Conclusion](https://github.com/eellak/gsoc2021-hashesDB/wiki/Work-Product-Report---GSoC-2021-Final-Report#conclusion)
 
 # Information
 * Student Name: Georgios
