@@ -229,9 +229,6 @@ A list of ideas for future improvements:
 
 * **Gained experience in Git**
 
-    Undoubtedly, working with git everyday benefited me, since I became much more comfortable with using it.
-
-* **Familiarized myself with Object–relational mapping**
-
+* **Familiarized myself with SQLAlchemy**
 
 # Conclusion 
