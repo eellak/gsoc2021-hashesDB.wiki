@@ -1,6 +1,6 @@
 # Table of Contents
 
-## Stand-alone commands
+## Standalone commands
 * [about](#about)
 * [schema](#schema)
 * [create](#create)
