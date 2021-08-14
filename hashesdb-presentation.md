@@ -232,5 +232,6 @@ A list of ideas for future improvements:
 
 * **Familiarized myself with SQLAlchemy**
 
-# Conclusion 
-    
+# Conclusion
+
+Overall, I am glad I participated in Google Summer of Code 2021, since this program gave me the opportunity to spend the summer honing my coding skills. I feel that I gathered valuable experience and I am really satisfied with the final result.
