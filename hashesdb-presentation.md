@@ -213,7 +213,7 @@ A list of ideas for future improvements:
 
     Although I had used git previously, this is the first time I used it in such a large project. At the same time, this was the first time I had to collaborate with another person in a coding project. During the coding period, I faced difficulties in following good version control practices. Although I made an effort to make independent pull requests that resolve a single issue, there were times when I failed to do so successfully. Without a doubt, this made it difficult for my mentor to review my code.
 
-* **Real-Life Error handling**
+* **Real-Life error handling**
 
     Writing software that will be used by other persons made me take error-handling much more seriously. At first, thinking about everything that could go wrong was hard for me. However, as time passed, I got used to handling errors correctly and printing informative error messages.
     
