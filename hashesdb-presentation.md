@@ -207,9 +207,11 @@ A list of ideas for future improvements:
 
 * **Time Management**
 
-By far the biggest challenge I faced during the program was time management. Especially in the first phase of the program, during which I had to combine my semester exams with working on my project, I often struggled to meet my weekly goals. Fortunately, in the second phase of the program I 
+    By far the biggest challenge I faced during the program was time management. Especially in the first phase of the program, during which I had to combine my semester exams with working on my project, I often struggled to meet my weekly goals. Fortunately, in the second phase of the program I was able to manage my time better. I focused full-time on the project and it was finally possible for me to enjoy the process without any external stress.
 
 * **Version Control**
+
+    Although I had used git previously, this is the first time I used it in such a large project. At the same time, this was the first time I had to collaborate with another person in a coding project. During the coding period, I faced difficulties in following good version control practices. Although I made an effort to make independent pull requests that resolve a single issue, there were times when I failed to do so successfully. Without a doubt, this made it difficult for my mentor to review my code.
 
 * **Error handling**
 
