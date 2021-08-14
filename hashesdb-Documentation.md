@@ -1,12 +1,21 @@
 # hashesdb Documentation
 
 * [about](#about)
-* [about](#about)
-* [about](#about)
-* [about](#about)
-* [about](#about)
-* [about](#about)
-* [about](#about)
+* [schema](#schema)
+* [create](#create)
+* [import](#import)
+* [export](#export)
+* [use](#use)
+* [scan](#scan)
+* [search](#search)
+* [sql](#sql)
+* [dbinfo](#dbinfo)
+* [hash-functions](#hash-functions)
+* [hash-is-available](#hash-is-available)
+* [search-duplicates](#search-duplicates)
+* [compare](#compare)
+* [reset](#reset)
+
 
 ## about
 
