@@ -19,7 +19,10 @@
 * [reset](#reset)
 
 ## about
-
+### Description
+This command prints information about the program
+### Examples
+`python parser.py about`
 ## schema
 
 ## create
