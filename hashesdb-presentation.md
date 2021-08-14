@@ -8,7 +8,7 @@ My work can be found in the [project's github repo](https://github.com/eellak/gs
    * [Features](#features)
 * [Project Journal](#project-journal)
 * [Usage](#usage)
-
+* [Documentation](#documentation)
 * [Future Improvements](#future-improvements)
 * [Challenges](#challenges)
 * [Learning Outcomes](#learning-outcomes)
