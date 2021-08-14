@@ -40,6 +40,7 @@ During the Google Summer of Code 2021 program I worked on developing **hashesdb*
 * Compare files using fuzzy hash functions such as ssdeep and tlsh
 * Print statistics about the stored hashes
 * Reset a hashesdb database
+* Interact with the tool through standalone commands or through a REPL dialog
 
 # Project Journal
 
