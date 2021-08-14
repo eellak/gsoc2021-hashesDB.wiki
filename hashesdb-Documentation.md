@@ -1,5 +1,7 @@
 # hashesdb Documentation
 
+## Table of Contents
+
 * [about](#about)
 * [schema](#schema)
 * [create](#create)
@@ -15,7 +17,6 @@
 * [search-duplicates](#search-duplicates)
 * [compare](#compare)
 * [reset](#reset)
-
 
 ## about
 
