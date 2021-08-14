@@ -366,7 +366,7 @@ This command resets a hashesdb database. It deletes all of its content and then 
   `python parser.py reset -d test.db`
 
 # REPL Commands
-
+TODO
 ## exit
 ## threads
 ## unuse
