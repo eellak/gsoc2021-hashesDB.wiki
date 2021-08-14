@@ -220,12 +220,15 @@ A list of ideas for future improvements:
 # Learning Outcomes
 
 * **Advanced my comprehension of technical documents**
+
     During the coding period, I read documentation almost every day, in order to be able to use different modules. In more detail, I regularly had to refer to the official Python documentation, as well as the SQLAlchemy documentation. Additionally, I had to read documentation for the different API's that were utilized in this project (Github API, Gitlab API, SoftwareHeritage API). Reading technical documents so often definitely improved my ability to quickly grasp the core concepts of a technical document and made it easier for me to efficiently extract useful information from a large documentation page. I believe that this experience made me a better developer, since understanding technical documents is a crucial part of software engineering. 
 
 * **Improved my documentation writing skills**
+
     Knowing that the code I write will be read by my mentor and/or by future contributors to the project made me to try hard to write easy-to-read and easy-to-maintain code. Hence, I forced myself to write thorough comments and extensive docstrings for every function that I wrote. Through this process I got better at explaining technical concepts in written form.
 
 * **Gained experience in Git**
+
     Undoubtedly, working with git everyday benefited me, since I became much more comfortable with using it.
 
 * **Familiarized myself with Object–relational mapping**
