@@ -174,9 +174,9 @@ This command calculates the hash values of targets and insert them into the data
 
     gitlab repos for which the hash values will be calculated
 
-  * **-c HASH_FUNCTION_NAME [HASH_FUNCTION_NAME ...],
+  * **-c HASH_FUNCTION_NAME [HASH_FUNCTION_NAME ...],**
 
-      --calculate HASH_FUNCTION_NAME [HASH_FUNCTION_NAME ...]**:
+    **--calculate HASH_FUNCTION_NAME [HASH_FUNCTION_NAME ...]**:
 
     hash functions which will be used for the hash value calculation
 
