@@ -82,7 +82,7 @@ This command prints information regarding a particular database.
 ### Examples
 * Print information regarding the database _test.db_:
 
-  `python stats.py dbinfo -d test.db`
+  `python parser.py dbinfo -d test.db`
 
 ## stats
 
