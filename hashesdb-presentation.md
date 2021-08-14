@@ -8,8 +8,7 @@ My work can be found in the [project's github repo](https://github.com/eellak/gs
    * [Features](#features)
 * [Project Journal](#project-journal)
 * [Usage](#usage)
-   * [Commands](#commands)
-   * [Examples](#examples)
+
 * [Future Improvements](#future-improvements)
 * [Challenges](#challenges)
 * [Learning Outcomes](#learning-outcomes)
@@ -56,144 +55,8 @@ In order to download the required packages, run `pip install -r requirements.txt
 
 In order to use hashesdb, you have to download the repository's content, download the required packages, navigate to the `src` directory and run `parser.py` with the appropriate arguments.
 
-## Commands
-
-There are two possible ways to interact with hashesdb:
-1. Interact with the use of standalone commands
-2. Interact with the use of a REPL dialog
-
-Below, we briefly present all the commands our tool includes.
-
-### Standalone commands
-
-hashesdb provides the following standalone commands:
-
-    about               print information about the program
-
-    schema              print schema documentation
-
-    create              create a hashesdb database at a given path
-
-    import              create a new hashesdb database and import data saved in a file
-
-    export              create a new file which contains data saved in a hashesdb database
-
-    use                 start an interactive dialog (REPL) with the specified database in use
-
-    scan                calculate the hash values of the targets and insert them in the database
-
-    search              search for files based on hash value and filename and output results in specified format
-
-    sql                 execute SQL queries on specified database and output results in specified format
-
-    dbinfo              print information regarding the specified database
-
-    stats               print statistics regarding the specified database
-
-    hash-functions      print the hash functions available in the specified database
-
-    hash-is-available   check if a hash function is available in a specified database
-       
-    search-duplicates   search for duplicates of a file inside a specified hashesdb database
-                        
-    compare             perform similarity comparsion with the use of fuzzy hashing
-
-    reset               resets database by deleting all of its content
-
-### REPL commands
- 
-In addition to the above commands, the REPL dialog provides the following extra commands:
-
-    exit                terminates the program
-  
-    threads             sets an upper bound regarding the threads the program can use
-    
-    unuse               stop using the currently used database
-    
-    status              prints information about the current state of the app (currently used database etc)
-    
-    save                commits unsaved changes to the database
-    
-    rollback            rolls back any changes to the database since the last call to 'save'
-
-In order to find more detailed information about the use of the above functions use the `-h` argument.
-
-For example, if you want to find out more about the `hash-functions` command, type:
-
-`python parser.py hash-functions -h`
-
-## Examples:
-The following are examples of common use cases of hashesdb. 
-
-* To create a new hashesdb database named _test.db_:
-
-    `python parser.py create -d test.db`
-
-* To see which hash functions are available in _test.db_:
-
-    `python parser.py hash-functions -d test.db --details`
-
-* To scan a local file and store its SWHID, MD5 and SHA1 hashes in _test.db_:
-
-    _Note: When scanning files, their SWHID is always calculated._
-
-    `python parser.py scan -d test.db -t /home/gk314/Downloads/helloworld.py -c md5 sha1`
-
-* To scan multiple local files and store their SWHID, MD5 and SHA1 hashes in _test.db_:
-
-    `python parser.py scan -d test.db -t /home/gk314/Downloads/helloworld.py /home/gk314/Downloads/add.py -c md5 sha1`
-
-* To scan a directory recursively and store SWHID, MD5 and SHA1 hashes in _test.db_:
-
-    `python parser.py scan -d test.db -t /home/gk314/Downloads -c md5 sha1 -r`
-
-* To download a Github repository at a specified location, scan it and store SWHID and sha256 hashes in _test.db_:
-
-    `python parser.py scan -d test.db -gh  eellak/gsoc2021-hashesDB -c sha256 -dw /home/gk314/Documents -r`
-
-* To download a Gitlab project at a specified location, scan it and store SWHID and sha256 hashes in _test.db_:
-
-    `python parser.py scan -d test.db -gl  27772322 -c sha256 -dw /home/gk314/Documents -r`
-
-* To search in _test.db_ for a file using file name as search criteria:
-
-    `python parser.py search --filename helloworld.py add.py`
-
-* To search in _test.db_ for a file using file name as search criteria and save the results in CSV format:
-
-    `python parser.py search --filename helloworld.py add.py -o /home/gk314/Documents/myfolder/results.csv`
-
-* To search in _test.db_ for a file using hash values as search criteria:
-
-    `python parser.py search --hash 2e2d9fbb106a1c7e3139ab98eb93d608 2e2d9fbb106a1c7e3139ab98eb93d608`
-
-* To search in _test.db_ for files with the same hash as a different file:
-
-    `python parser.py search-duplicates -f /home/gk314/Documents/helloworld.py`
-
-* To execute a SQL query (SELECT or a DELETE statement) on _test.db_:
-
-    `python parser.py sql -d test.db -q "SELECT * FROM HASH`
-
-* To execute a SELECT query on _test.db_ and save the results in JSON format:
-
-    `python parser.py sql -d test.db -q "SELECT * FROM HASH" -o /home/gk314/Documents/result.json`
-
-* To export _test.db_ in CSV format (and save the produced .csv files inside a new folder located at a given path, for example: _/home/gk314/Documents/csvtest_):
-
-    `python parser.py export -d test.db -f /home/gk314/Documents/csvtest -e csv`
-
-* To open a REPL dialog:
-
-    `python parser.py`
-
-* To read documentation about the database schema:
-
-    `python parser.py schema`
-
-* To learn everything about a specific command, prints its help message. For example:
-
-    `python parser.py scan -h`
+## Documentation
+You can find extensive user documentation [here](https://github.com/eellak/gsoc2021-hashesDB/wiki/hashesdb-Documentation).
 
 # Future Improvements
 A list of ideas for future improvements:
