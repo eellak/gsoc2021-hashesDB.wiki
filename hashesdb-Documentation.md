@@ -2,7 +2,7 @@
 
 ## Table of Contents
 
-*Stand-alone commands
+* Stand-alone commands
   * [about](#about)
   * [schema](#schema)
   * [create](#create)
@@ -19,7 +19,7 @@
   * [search-duplicates](#search-duplicates)
   * [compare](#compare)
   * [reset](#reset)
-*REPL commands
+* REPL commands
   * [exit](#exit)
   * [threads](#threads)
   * [unuse](#unuse)
@@ -36,7 +36,7 @@ This command prints information about the program.
 No arguments
 
 ### Examples
-* Print information about the program:
+* Print information about the program
 
   `python parser.py about`
 
@@ -49,7 +49,7 @@ This command prints documentation regarding the database schema.
 No arguments
 
 ### Examples
-* Print documentation regarding the database schema:
+* Print documentation regarding the database schema
 
   `python parser.py schema`
 
@@ -80,7 +80,7 @@ This command prints information regarding a particular database.
 ### Examples
 * Print information regarding the database _test.db_:
 
-`python stats.py dbinfo -d test.db`
+  `python stats.py dbinfo -d test.db`
 
 ## stats
 
@@ -95,7 +95,7 @@ This command prints statistics regarding a particular database.
 ### Examples
 * Print statistics regarding the database _test.db_:
 
-`python stats.py stats -d test.db`
+  `python stats.py stats -d test.db`
 
 ## hash-functions
 
@@ -205,4 +205,5 @@ This command resets a hashesdb database. It deletes all of its content and then 
 
 ### Examples
 * Reset database _test.db_
+
   `python parser.py reset -d test.db`
