@@ -73,7 +73,7 @@ hashesdb provides the following standalone commands:
 
     schema              print schema documentation
 
-    create              create a hashesdb database at a gien path
+    create              create a hashesdb database at a given path
 
     import              create a new hashesdb database and import data saved in a file
 
@@ -213,17 +213,22 @@ A list of ideas for future improvements:
 
     Although I had used git previously, this is the first time I used it in such a large project. At the same time, this was the first time I had to collaborate with another person in a coding project. During the coding period, I faced difficulties in following good version control practices. Although I made an effort to make independent pull requests that resolve a single issue, there were times when I failed to do so successfully. Without a doubt, this made it difficult for my mentor to review my code.
 
-* **Error handling**
+* **Real-Life Error handling**
+
+    
 
 # Learning Outcomes
 
+* **Advanced my comprehension of technical documents**
+    During the coding period, I read documentation almost every day, in order to be able to use different modules. In more detail, I regularly had to refer to the official Python documentation, as well as the SQLAlchemy documentation. Additionally, I had to read documentation for the different API's that were utilized in this project (Github API, Gitlab API, SoftwareHeritage API). Reading technical documents so often definitely improved my ability to quickly grasp the core concepts of a technical document and made it easier for me to efficiently extract useful information from a large documentation page. I believe that this experience made me a better developer, since understanding technical documents is a crucial part of software engineering. 
+
+* **Improved my documentation writing skills**
+    Knowing that the code I write will be read by my mentor and/or by future contributors to the project made me to try hard to write easy-to-read and easy-to-maintain code. Hence, I forced myself to write thorough comments and extensive docstrings for every function that I wrote. Through this process I got better at explaining technical concepts in written form.
+
 * **Gained experience in Git**
+    Undoubtedly, working with git everyday benefited me, since I became much more comfortable with using it.
 
-* **Improved my technical writing skills**
-
-* **Familiarized myself with SQLAlchemy**
-
-* **Enhanced my time management skills**
+* **Familiarized myself with Object–relational mapping**
 
 
 # Conclusion 
