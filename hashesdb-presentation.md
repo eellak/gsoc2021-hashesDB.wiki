@@ -123,6 +123,7 @@ For example, if you want to find out more about the `hash-functions` command, ty
 `python parser.py hash-functions -h`
 
 ## Examples:
+The following are examples of common use cases of hashesdb. 
 
 * To create a new hashesdb database named _test.db_:
 
