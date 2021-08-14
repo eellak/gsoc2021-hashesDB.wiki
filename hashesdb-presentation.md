@@ -191,7 +191,7 @@ The following are examples of common use cases of hashesdb.
 
     `python parser.py schema`
 
-* To learn everything about a specific command by, prints its help message. For example:
+* To learn everything about a specific command, prints its help message. For example:
 
     `python parser.py scan -h`
 
