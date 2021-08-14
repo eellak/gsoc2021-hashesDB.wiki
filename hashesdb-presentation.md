@@ -222,7 +222,7 @@ A list of ideas for future improvements:
 
 * **Advanced my comprehension of technical documents**
 
-    During the coding period, I read documentation almost every day, in order to be able to use different modules. In more detail, I regularly had to refer to the official Python documentation, as well as the SQLAlchemy documentation. Additionally, I had to read documentation for the different API's that were utilized in this project (Github API, Gitlab API, SoftwareHeritage API). Reading technical documents so often definitely improved my ability to quickly grasp the core concepts of a technical document and made it easier for me to efficiently extract useful information from a large documentation page. I believe that this experience made me a better developer, since understanding technical documents is a crucial part of software engineering. 
+    During the coding period, I read documentation almost every day, in order to be able to use different modules. In more detail, I regularly had to refer to the official Python documentation, as well as the SQLAlchemy documentation. Additionally, I had to read documentation for the different API's that were utilized in this project (Github API, Gitlab API, SoftwareHeritage API). Reading documentation so often definitely improved my ability to quickly grasp the core concepts of a technical document and made it easier for me to efficiently extract useful information from a large documentation page. I believe that this experience made me a better developer, since understanding technical documents is a crucial part of software engineering. 
 
 * **Improved my documentation writing skills**
 
