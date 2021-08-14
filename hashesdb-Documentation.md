@@ -2,30 +2,30 @@
 
 ## Table of Contents
 
-* Stand-alone commands
-  * [about](#about)
-  * [schema](#schema)
-  * [create](#create)
-  * [import](#import)
-  * [export](#export)
-  * [use](#use)
-  * [scan](#scan)
-  * [search](#search)
-  * [sql](#sql)
-  * [dbinfo](#dbinfo)
-  * [stats](#stats)
-  * [hash-functions](#hash-functions)
-  * [hash-is-available](#hash-is-available)
-  * [search-duplicates](#search-duplicates)
-  * [compare](#compare)
-  * [reset](#reset)
-* REPL commands
-  * [exit](#exit)
-  * [threads](#threads)
-  * [unuse](#unuse)
-  * [status](#status)
-  * [save](#save)
-  * [rollback](#rollback)
+### Stand-alone commands
+* [about](#about)
+* [schema](#schema)
+* [create](#create)
+* [import](#import)
+* [export](#export)
+* [use](#use)
+* [scan](#scan)
+* [search](#search)
+* [sql](#sql)
+* [dbinfo](#dbinfo)
+* [stats](#stats)
+* [hash-functions](#hash-functions)
+* [hash-is-available](#hash-is-available)
+* [search-duplicates](#search-duplicates)
+* [compare](#compare)
+* [reset](#reset)
+### REPL commands
+* [exit](#exit)
+* [threads](#threads)
+* [unuse](#unuse)
+* [status](#status)
+* [save](#save)
+* [rollback](#rollback)
 
 ## about
 
