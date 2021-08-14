@@ -1,6 +1,6 @@
 # Table of Contents
 
-## Standalone commands
+## [Standalone commands](#standalone-commands-1)
 * [about](#about)
 * [schema](#schema)
 * [create](#create)
@@ -17,7 +17,7 @@
 * [search-duplicates](#search-duplicates)
 * [compare](#compare)
 * [reset](#reset)
-## REPL commands
+## [REPL Commands](#repl-commands-1)
 * [exit](#exit)
 * [threads](#threads)
 * [unuse](#unuse)
