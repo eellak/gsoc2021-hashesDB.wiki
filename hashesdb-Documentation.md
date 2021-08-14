@@ -27,6 +27,8 @@
 
 ***
 
+All the following commands have an additional `-h` arguments, which prints a relative help message.
+
 # Standalone Commands
 
 ## about
