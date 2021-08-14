@@ -431,10 +431,66 @@ This command resets a hashesdb database. It deletes all of its content and then 
   `python parser.py reset -d test.db`
 
 # REPL Commands
-TODO
+
+You can begin a REPL dialog by either:
+
+1. Beginning a REPL dialog with no used database
+  
+  `python parser.py`
+
+2. Beginning a REPL dialog with _test.db_ as the used database
+  
+  `python parser.py use test.db`
+
+In the REPL dialog, the standalone commands continue to work. However, the -d database does not exist anymore (with the exception of the create command). Instead, the user chooses the database he wants to use with the `use` command. Then, every command he executes through the REPL dialog is executed on the used database.
+
+For example:
+
+* Standalone command:
+  `python parser.py hash-functions -d test.db --details`
+
+* REPL dialog equivelant:
+  `>> use test.db`
+  `>> hash-function --details`
+
+In the REPL dialog, the user has the opportunity to cancel unwanted changes with the `rollback` command. In order to make the changes permanent, the user has to execute the `save` command.
+
+In addition to the standalone commands, the REPL dialog provides the following commands.
+
 ## exit
+
+### Description
+This command terminates the program.
+
 ## threads
+
+### Description
+This command sets an upper bound regarding the threads the programm can use.
+
+### Arguments
+  * **-j THREADS_NUMBER, --jobs THREADS_NUMBER**:
+
+    number of threads to be used. default: 1
+
 ## unuse
+
+### Description
+This command results stop using the currently used database.
+
+### Description
+This command results stop using the currently used database.
+
 ## status
+
+### Description
+This command prints information about the current state of the app.
+
 ## save
+
+### Description
+This command commits unsaved changes to the database
+
 ## rollback
+
+### Description
+This command rolls back any changes to the database since the last call to 'save'.
