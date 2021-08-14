@@ -153,6 +153,67 @@ This command starts an interactive dialog (REPL) with the specified database in 
 
 ## scan
 
+### Description
+This command calculates the hash values of targets and insert them into the database.
+
+
+### Arguments
+  * **-d DATABASE_PATH, --database DATABASE_PATH, --db DATABASE_PATH**:
+
+    path to a hashesdb database (.db file)
+
+  * **-t TARGET [TARGET ...], --targets TARGET [TARGET ...]**:
+
+    targets for which the hash value will be calculated
+  
+  * **-gh GITHUB_TARGET [GITHUB_TARGET ...], --github GITHUB_TARGET [GITHUB_TARGET ...]**:
+
+    github repos for which the hash values will be calculated
+
+  * **-gl GITLAB_TARGET [GITLAB_TARGET ...], --gitlab GITLAB_TARGET [GITLAB_TARGET ...]**:
+
+    gitlab repos for which the hash values will be calculated
+
+  * **-c HASH_FUNCTION_NAME [HASH_FUNCTION_NAME ...], --calculate HASH_FUNCTION_NAME [HASH_FUNCTION_NAME ...]**:
+
+    hash functions which will be used for the hash value calculation
+
+  * **-dw DOWNLOAD_LOCATION, --download-location DOWNLOAD_LOCATION**:
+
+    path to location where remote targets will be downloaded to. default: current working directory
+
+  * **-j THREADS_NUMBER, --jobs THREADS_NUMBER**:
+
+    number of threads to be used. default: 1
+
+  * **-r, --recursive**:
+
+    allows recursive scanning the contents of directories
+
+### Examples
+
+* Scan a local file and store its SWHID, MD5 and SHA1 hashes in _test.db_:
+
+  _Note: When scanning files, their SWHID is always calculated._
+
+  `python parser.py scan -d test.db -t /home/gk314/Downloads/helloworld.py -c md5 sha1`
+
+* Scan multiple local files and store their SWHID, MD5 and SHA1 hashes in _test.db_:
+
+  `python parser.py scan -d test.db -t /home/gk314/Downloads/helloworld.py /home/gk314/Downloads/add.py -c md5 sha1`
+
+* Scan a directory recursively and store SWHID, MD5 and SHA1 hashes in _test.db_:
+
+  `python parser.py scan -d test.db -t /home/gk314/Downloads -c md5 sha1 -r`
+
+* Sownload a Github repository at a specified location, scan it and store SWHID and sha256 hashes in _test.db_:
+
+  `python parser.py scan -d test.db -gh  eellak/gsoc2021-hashesDB -c sha256 -dw /home/gk314/Documents -r`
+
+* Sownload a Gitlab project at a specified location, scan it and store SWHID and sha256 hashes in _test.db_:
+
+  `python parser.py scan -d test.db -gl  27772322 -c sha256 -dw /home/gk314/Documents -r`
+
 ## search
 
 ### Description
