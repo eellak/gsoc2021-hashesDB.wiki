@@ -52,10 +52,9 @@ You can find the project's journal [here](https://github.com/gkosm314/gsoc2021-h
 
 # Usage
 
-In order to use hashesdb, you have to download the repository's content, download the required packages, navigate to the `src` directory and run `parser.py` with the appropriate arguments.
-
 In order to download the required packages, run `pip install -r requirements.txt`
 
+In order to use hashesdb, you have to download the repository's content, download the required packages, navigate to the `src` directory and run `parser.py` with the appropriate arguments.
 
 ## Commands
 
