@@ -215,6 +215,7 @@ A list of ideas for future improvements:
 
 * **Real-Life Error handling**
 
+    Writing software that will be used by other persons made me take error-handling much more seriously. At first, thinking about everything that could go wrong was hard for me. However, as time passed, I got used to handling errors correctly and printing informative error messages.
     
 
 # Learning Outcomes
@@ -232,3 +233,4 @@ A list of ideas for future improvements:
 * **Familiarized myself with SQLAlchemy**
 
 # Conclusion 
+    
