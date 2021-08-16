@@ -141,7 +141,7 @@ This command exports the data stored in the database. It creates a different fil
 ## use
 
 ### Description
-This command starts an interactive dialog (REPL) with the specified database in use.
+This command starts an interactive dialog (REPL) with the specified database in use. If no database exists at the given path, this command will attempt to create a hashesdb database at the given path, if it is possible.
 
 ### Arguments
   * **-d DATABASE_PATH, --database DATABASE_PATH, --db DATABASE_PATH**:
@@ -158,6 +158,9 @@ This command starts an interactive dialog (REPL) with the specified database in 
 ### Description
 This command calculates the hash values of targets and insert them into the database.
 
+### Authentication
+In order to scan Github repositories or Gitlab projects, you will be asked to enter a personal access token.
+If you want to avoid entering your token every time you want to scan something remotely, you can store your token in a txt file inside the `src` directory. The txt file should be named `github-token.txt` or `gitlab-token.txt` respectively.
 
 ### Arguments
   * **-d DATABASE_PATH, --database DATABASE_PATH, --db DATABASE_PATH**:
