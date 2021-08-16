@@ -62,6 +62,7 @@ You can find extensive user documentation [here](https://github.com/eellak/gsoc2
 # Future Improvements
 A list of ideas for future improvements:
 * For each database, create a log in which the error messages will be saved
+* Add SQL dump as possible format for the `export` command
 * Replace [thoth-ssdeep](https://pypi.org/project/thoth-ssdeep/) and [tlsh](https://pypi.org/project/tlsh/) modules with [fuzzyhashlib](https://pypi.org/project/fuzzyhashlib/) module, when fuzzyhashlib's next version comes out. The current version (0.0.9) is supposed to be the last version written in Python 2. This module will provide a common interface for all the fuzzy hash functions. Additionally, it will provide support for the **sdhash** fuzzy hash function.
 * Multi-threading implementation of the scan command
 * Support for Bitbucket project scanning
