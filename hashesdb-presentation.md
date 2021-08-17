@@ -8,6 +8,7 @@ My work can be found in the [project's github repo](https://github.com/eellak/gs
    * [Features](#features)
 * [Project Journal](#project-journal)
 * [Usage](#usage)
+* [Tests](#tests)
 * [Documentation](#documentation)
 * [Future Improvements](#future-improvements)
 * [Challenges](#challenges)
@@ -64,6 +65,8 @@ Try upgrading pip using: `python -m pip install -U pip`
 
 # Documentation
 You can find extensive user documentation [here](https://github.com/eellak/gsoc2021-hashesDB/wiki/hashesdb-Documentation).
+
+# Tests
 
 # Future Improvements
 A list of ideas for future improvements:
