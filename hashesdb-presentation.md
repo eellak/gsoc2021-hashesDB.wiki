@@ -56,6 +56,8 @@ In order to download the required packages, run `pip install -r requirements.txt
 
 In order to use hashesdb, you have to download the repository's content, download the required packages, navigate to the `src` directory and run `parser.py` with the appropriate arguments.
 
+hashesdb has been tested on Linux machines.
+
 # Documentation
 You can find extensive user documentation [here](https://github.com/eellak/gsoc2021-hashesDB/wiki/hashesdb-Documentation).
 
