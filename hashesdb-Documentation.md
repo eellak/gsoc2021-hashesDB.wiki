@@ -455,7 +455,7 @@ For example:
 
 * REPL dialog equivelant:
 
-    `>> use test.db`
+    `>> use -d test.db`
 
     `>> hash-function --details`
 
