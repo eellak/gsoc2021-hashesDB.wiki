@@ -45,7 +45,7 @@ During the Google Summer of Code 2021 program I worked on developing **hashesdb*
 
 # Project Journal
 
-During the coding period, I maintained a personal journal, in which I logged my daily progress. Keeping a journal proved to be really useful, since it helped me to stay on track and to objectively assess my progress.
+During the coding period, I maintained a personal journal, in which I logged my daily progress. Keeping a journal proved to be really useful, since it helped me to stay on track and to objectively assess myself.
 
 It is important to note that this journal describes what I worked on everyday locally on my computer. As a result, some commits may appear a few days later, since I may have not pushed them on Github at the same day I worked on them.
 
