@@ -59,7 +59,7 @@ In order to use hashesdb, you have to download the repository's content, downloa
 
 hashesdb has been tested on Linux machines.
 
-> **Note**: In case you encounter problems when installing the requirements (For example: _Command "python setup.py egg_info" failed with error code 1 in /tmp/pip-build-bubgz7cs/thoth-ssdeep/_):
+> **Note**: In case you encounter problems when installing the required packages (For example: _Command "python setup.py egg_info" failed with error code 1 in /tmp/pip-build-bubgz7cs/thoth-ssdeep/_):
 >
 > Try upgrading pip using: `python -m pip install -U pip`
 
@@ -67,6 +67,7 @@ hashesdb has been tested on Linux machines.
 You can find extensive user documentation [here](https://github.com/eellak/gsoc2021-hashesDB/wiki/hashesdb-Documentation).
 
 # Tests
+You can run all the unit tests by running `test/run_tests.py`.
 
 # Future Improvements
 A list of ideas for future improvements:
