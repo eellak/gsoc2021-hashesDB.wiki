@@ -63,7 +63,7 @@ hashesdb has been tested on Linux machines.
 >
 > Try upgrading pip using: `python -m pip install -U pip` or `python3 -m pip install -U pip`.
 >
-> It is suggested that you use pip 21.2.4 for the installation.
+> It is suggested that you use **pip 21.2.4** for the installation.
 
 # Documentation
 You can find extensive user documentation [here](https://github.com/eellak/gsoc2021-hashesDB/wiki/hashesdb-Documentation).
