@@ -62,7 +62,7 @@ hashesdb has been tested on Linux machines.
 > **Note**: In case you encounter problems when installing the required packages (For example: _Command "python setup.py egg_info" failed with error code 1 in /tmp/pip-build-bubgz7cs/thoth-ssdeep/_):
 >
 > Try upgrading pip using: `python -m pip install -U pip` or `python3 -m pip install -U pip`.
-
+>
 > It is suggested that you use pip 21.2.4 for the installation.
 
 # Documentation
